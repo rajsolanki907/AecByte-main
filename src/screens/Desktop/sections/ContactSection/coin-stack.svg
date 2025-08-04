@@ -1,0 +1,31 @@
+
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 100 100"
+      fill="none"
+      stroke="#FFAC33"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    >
+      <!-- Larger coin stack -->
+      <ellipse cx="25" cy="20" rx="15" ry="5" fill="#FFC72C" />
+      <path d="M10 20 L10 80 A15 5 0 0 0 25 85 A15 5 0 0 0 40 80 L40 20" fill="#FFD700" />
+      <ellipse cx="25" cy="80" rx="15" ry="5" fill="#FFC72C" />
+      <path d="M10 20 L10 25 A15 5 0 0 0 25 30 A15 5 0 0 0 40 25 L40 20" fill="#FFAC33" />
+      <path d="M10 30 L10 35 A15 5 0 0 0 25 40 A15 5 0 0 0 40 35 L40 30" fill="#FFAC33" />
+      <path d="M10 40 L10 45 A15 5 0 0 0 25 50 A15 5 0 0 0 40 45 L40 40" fill="#FFAC33" />
+      <path d="M10 50 L10 55 A15 5 0 0 0 25 60 A15 5 0 0 0 40 55 L40 50" fill="#FFAC33" />
+      <path d="M10 60 L10 65 A15 5 0 0 0 25 70 A15 5 0 0 0 40 65 L40 60" fill="#FFAC33" />
+      <path d="M10 70 L10 75 A15 5 0 0 0 25 80 A15 5 0 0 0 40 75 L40 70" fill="#FFAC33" />
+
+      <!-- Smaller coin stack -->
+      <ellipse cx="65" cy="40" rx="12" ry="4" fill="#FFC72C" />
+      <path d="M53 40 L53 80 A12 4 0 0 0 65 84 A12 4 0 0 0 77 80 L77 40" fill="#FFD700" />
+      <ellipse cx="65" cy="80" rx="12" ry="4" fill="#FFC72C" />
+      <path d="M53 40 L53 44 A12 4 0 0 0 65 48 A12 4 0 0 0 77 44 L77 40" fill="#FFAC33" />
+      <path d="M53 50 L53 54 A12 4 0 0 0 65 58 A12 4 0 0 0 77 54 L77 50" fill="#FFAC33" />
+      <path d="M53 60 L53 64 A12 4 0 0 0 65 68 A12 4 0 0 0 77 64 L77 60" fill="#FFAC33" />
+      <path d="M53 70 L53 74 A12 4 0 0 0 65 78 A12 4 0 0 0 77 74 L77 70" fill="#FFAC33" />
+    </svg>
+  
