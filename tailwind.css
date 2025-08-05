@@ -23,7 +23,9 @@ html.dark .text-#4682b4 {
 html.dark .border-#4682b4 {
   border-color: #90caf9;
 }
-
+html.dark .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, rgba(0, 194, 255, 0.8), rgba(138, 43, 226, 0.8));
+}
 :root {
   --app-primary: rgba(255, 255, 255, 1);
   --app-secondary: rgba(245, 245, 245, 1);

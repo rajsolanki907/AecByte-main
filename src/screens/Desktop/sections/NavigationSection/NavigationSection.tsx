@@ -1,4 +1,5 @@
-import React from "react";
+
+
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -40,7 +41,7 @@ export const NavigationSection = (): JSX.Element => {
                 )}
 
                 {item.hasDropdown && (
-                  <NavigationMenuContent className="min-w-[200px] bg-white shadow-lg rounded-md border">
+                  <NavigationMenuContent className="min-w-[200px] bg-white shadow-lg rounded-md border overflow-hidden max-h-[300px]">
                     <ul className="grid p-2">
                       <li className="p-2 hover:bg-muted rounded-md transition-colors">
                         <NavigationMenuLink className="text-gray-700 hover:text-gray-900">

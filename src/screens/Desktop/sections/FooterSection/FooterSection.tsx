@@ -119,7 +119,7 @@ export const FooterSection = (): JSX.Element => {
           <img
             className="w-32 h-12 object-contain"
             alt="Lunio logo"
-            src="/lunio-mein-logo-ai-febicon-png-01-1-1.png"
+            src="favicon.png"
           />
 
           {/* Footer Links */}

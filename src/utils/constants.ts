@@ -1,6 +1,6 @@
 // API Configuration
 export const API_CONFIG = {
-  BASE_URL: process.env.NODE_ENV === 'production' 
+  BASE_URL:process.env.NODE_ENV === 'production' 
     ? 'https://api.luniq.com' 
     : 'http://localhost:3001',
   TIMEOUT: 10000,
