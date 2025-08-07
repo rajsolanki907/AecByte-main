@@ -24,8 +24,8 @@ export const NavigationSection = (): JSX.Element => {
   ];
 
   return (
-    <nav className="w-full border-b border-[#0000001a] bg-[linear-gradient(135deg,rgba(0,194,255,1)_43%,rgba(138,43,226,1)_100%)] overflow-x-auto">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-10">
+    <nav className="w-full border-b border-[#0000001a] bg-[linear-gradient(135deg,rgba(0,194,255,1)_43%,rgba(138,43,226,1)_100%)] ">
+      <div className="container relative mx-auto px-4 sm:px-6 lg:px-10">
         <NavigationMenu className="max-w-none py-3">
           <NavigationMenuList className="flex gap-3 lg:gap-5 min-w-max">
             {navItems.map((item, index) => (
@@ -41,7 +41,7 @@ export const NavigationSection = (): JSX.Element => {
                 )}
 
                 {item.hasDropdown && (
-                  <NavigationMenuContent className="min-w-[200px] bg-white shadow-lg rounded-md border overflow-hidden max-h-[300px]">
+                  <NavigationMenuContent className="min-w-[200px] bg-white shadow-lg rounded-md border z-50">
                     <ul className="grid p-2">
                       <li className="p-2 hover:bg-muted rounded-md transition-colors">
                         <NavigationMenuLink className="text-gray-700 hover:text-gray-900">
